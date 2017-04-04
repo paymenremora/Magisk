@@ -1,5 +1,14 @@
 #include "magiskhide.h"
 
+#ifdef INDEP_BINARY
+int magiskhide_main(int argc, char *argv[]);
+int main(int argc, char *argv[]) {
+	return magiskhide_main(argc, argv);
+}
+#else
+#include "magisk.h"
+#endif
+
 FILE *logfile;
 int i, list_size, pipefd[2];
 char **hide_list = NULL, buffer[512];
@@ -17,7 +26,7 @@ static void terminate(int sig) {
 	exit(0);
 }
 
-int main(int argc, char *argv[]) {
+int magiskhide_main(int argc, char *argv[]) {
 
 	if (argc > 1) {
 		if (strcmp(argv[1], "--daemon") == 0)

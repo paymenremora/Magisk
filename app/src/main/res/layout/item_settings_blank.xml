@@ -18,6 +18,8 @@
     <com.google.android.material.card.MaterialCardView
         style="@style/WidgetFoundation.Card"
         android:layout_width="match_parent"
+        isEnabled="@{item.enabled}"
+        android:alpha="@{item.enabled ? 1f : .5f}"
         android:layout_height="wrap_content"
         android:onClick="@{(view) -> callback.onItemPressed(view, item)}"
         tools:layout_gravity="center">

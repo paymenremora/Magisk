@@ -10,7 +10,7 @@
     <item android:id="@android:id/secondaryProgress">
         <clip>
             <shape>
-                <solid android:color="?colorSecondary" />
+                <solid android:color="@color/defColorSecondary" />
             </shape>
         </clip>
     </item>
@@ -18,7 +18,7 @@
     <item android:id="@android:id/progress">
         <clip>
             <shape>
-                <solid android:color="?colorPrimary" />
+                <solid android:color="@color/defColorPrimary" />
             </shape>
         </clip>
     </item>

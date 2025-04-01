@@ -1,10 +1,11 @@
 [package]
-name = "rustup_wrapper"
+name = "elf-cleaner"
 version = "0.0.0"
-edition = "2021"
+edition = "2024"
 
 [dependencies]
-home = "0.5"
+object = { version = "0.36", features = ["build"] }
+anyhow = "1.0"
 
 [profile.release]
 strip = true
